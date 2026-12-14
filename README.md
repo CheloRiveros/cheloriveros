@@ -16,5 +16,3 @@ OpenTelemetry · Claude Code, MCP, LLM evals
 
 Most of my work is in private company repos. More at **[cheloriveros.com](https://cheloriveros.com)**
 · [LinkedIn](https://www.linkedin.com/in/marceloriveros) · [Resume](https://cheloriveros.com/resume.pdf)
-
-Open to US roles · H-1B1 eligible (US–Chile FTA, no lottery)
