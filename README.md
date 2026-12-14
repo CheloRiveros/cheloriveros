@@ -1,36 +1,20 @@
-<h1 align="center">
-Hi there 👋 Chelo Riveros here
-</h1>
+# Marcelo Riveros
 
-## About me
+Senior Software Engineer at MACH · BCI (Chile). 8+ years building payment systems and
+developer platforms used by 5+ banking apps.
 
-### What do i do
+**What I work on**
+- **AI agent workflows**: Claude Code plugins + GitHub Actions that take a banking app flow
+  from Figma to a tested pull request, with readiness gates, CI-enforced standards across
+  24 services, and automated Android/iOS walkthroughs. Measured with replay evals.
+- **Server-Driven UI platform**: one TypeScript contract generating JSON Schema, Kotlin and
+  Swift for web, iOS and Android (93% less generated code). Award-winning.
+- **Payments**: built a QR payment service from zero to 300K DAU, cut SDK auth latency 20x.
 
-I work in MACH as a Senior Backend Software Engineer 💻.  
-Passionate about creating efficient, scalable and high performance 🛠.  
-I love to develop great UX and DX solutions 🔮.  
-In my free time i play videogames and sports ⚽🥎🚴‍♀️🏇.  
-Used to be a drummer 🥁.  
-Love to travel and do trekking ✈ 🏕.  
-Would like to learn astronomy 🔭.
+**Stack**: TypeScript/Node, Java/Spring Boot, Kotlin, Swift · AWS, Azure, Kubernetes, Kafka,
+OpenTelemetry · Claude Code, MCP, LLM evals
 
-### Skills
-- Python
-- Javascript/Typescript
-- React/React Native
-- Docker
-- AWS
-- Ruby/Ruby on Rails
-- Elixir
-- Angular
+Most of my work is in private company repos. More at **[cheloriveros.com](https://cheloriveros.com)**
+· [LinkedIn](https://www.linkedin.com/in/marceloriveros) · [Resume](https://cheloriveros.com/resume.pdf)
 
-![](https://komarev.com/ghpvc/?username=cheloriveros&color=blueviolet)
-
-### Links
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/cheloriveros)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/marceloriveros/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/chelo.riveros/) 
-
-### Stats
-
-[![My GitHub stats](https://github-readme-stats.vercel.app/api?username=CheloRiveros&count_private=true&show_icons=true&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CheloRiveros&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+Open to US roles · H-1B1 eligible (US–Chile FTA, no lottery)
